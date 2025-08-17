@@ -1,0 +1,224 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* CONSTRUINDO O HEADER  */
+.container {
+    display: grid;
+    flex-direction: column;
+    width: 1280px;
+    justify-content: center;
+    margin: auto;
+}
+
+.header {
+    display: grid;
+    height: 459px;
+    background: url(img/Header_Background.png) lightgray 50% / cover no-repeat;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 757px;
+    height: 270px;
+    margin-top: 94px;
+    margin-left: 261px;
+    justify-items: center;
+    font-family: "Open Sans", sans-serif;
+    gap: 24px;
+}
+
+.header .content h1 {
+    font-family: "Luckiest Guy", cursive;
+    width: 313px;
+    height: 112px;
+    color: white;
+    text-align: center;
+    font-size: 56px;
+    text-transform: uppercase;
+}
+
+.botao {
+    display: inline;
+    width: 205px;
+    height: 44px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50px;
+    padding: 10px;
+    gap: 10px
+}
+
+.botao1 {
+    background-color: white;
+}
+
+.botao2 {
+    background-color: #23272A;
+    color: white;
+    margin-left: 16px;
+}
+
+/* CONSTRUINDO A SECÇÃO 1*/
+
+.section1 {
+    display: flex;
+    flex-direction: row;
+    width: 971px;
+    height: 394px;
+    margin: 16px 155px 16px 154px;
+}
+
+.section1 img {
+    width: 607px;
+    height: 394px;
+}
+
+.section1 .section_text1 {
+    width: 348px;
+    height: 374px;
+}
+
+.section1 .section_text1 h2 {
+    font-size: 40px;
+    font-family: "Open Sans", sans-serif;
+    width: 329px;
+    height: 270px;
+    font-weight: 800;
+    color: #23272A;
+    font-kerning: normal;
+    margin-top: 10px;
+}
+
+.section1 .section_text1 p {
+    font-size: 16px;
+    font-family: "Open Sans", sans-serif;
+    color: #23272A;
+    width: 348px;
+    height: 88px;
+}
+
+/* CONSTRUINDO A SECÇÃO 2*/
+
+
+.section2 {
+    display: flex;
+    flex-direction: row;
+    height: 448px;
+    background: #F6F6F6;
+}
+
+.section2 .section_text2 {
+    width: 351px;
+    height: 212px;
+    margin: 81px 0 81px 153px;
+}
+
+.section2 img {
+    width: 607px;
+    height: 394px;
+}
+
+.section2 .section_text2 h2 {
+    display: flex;
+    font-size: 40px;
+    font-family: "Open Sans", sans-serif;
+    width: 329px;
+    font-weight: 800;
+}
+
+.section2 .section_text2 p {
+    font-size: 16px;
+    font-family: "Open Sans", sans-serif;
+    color: #23272A;
+    width: 348px;
+    height: 88px;
+}
+
+
+/* CONSTRUINDO A SECÇÃO 3*/
+
+
+.section3 {
+    display: flex;
+    flex-direction: row;
+    width: 971px;
+    height: 394px;
+    margin: 16px 0 16px 153px;
+}
+
+.section3 img {
+    width: 607px;
+    height: 394px;
+}
+
+.section3 .section_text3 {
+    width: 351px;
+    height: 234px;
+    margin: 107px 0 107px 0;
+}
+
+.section3 .section_text3 h2 {
+    display: flex;
+    font-size: 40px;
+    font-family: "Open Sans", sans-serif;
+
+    font-weight: 800;
+}
+
+.section3 .section_text3 p {
+    font-size: 16px;
+    font-family: "Open Sans", sans-serif;
+    color: #23272A;
+    width: 348px;
+}
+
+
+/* CONSTRUINDO A SECÇÃO 4*/
+
+.section4 {
+    display: block;
+    height: 744px;
+    background: #F6F6F6;
+    font-family: "Luckiest Guy", cursive;
+    text-align: center;
+}
+
+.section4 img {
+    width: 784px;
+    height: 508px;
+}
+
+.section4 .section_text4 h2 {
+    font-size: 40px;
+    font-family: "Luckiest Guy", cursive;
+    width: 608px;
+    height: 80px;
+    font-weight: 800;
+    margin: 40px 336px 16px 336px;
+
+}
+
+.section4 .section_text4 p {
+    margin: 16px auto;
+    font-size: 16px;
+    font-family: "Open Sans", sans-serif;
+    color: #23272A;
+    width: 802px;
+    height: 44px;
+}
+
+/* CONSTRUINDO O FOOTER*/
+
+.footer {
+    display: flex;
+    background-color: #23272A;
+    justify-content: center;
+    align-items: center;
+    height: 134px;
+}
